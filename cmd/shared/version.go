@@ -22,7 +22,7 @@ import (
 	"time"
 
 	operatorsv1alpha1 "github.com/operator-framework/api/pkg/operators/v1alpha1"
-	"github.com/vmware-tanzu/velero/pkg/client"
+	"github.com/velero-io/velero/pkg/client"
 )
 
 const (

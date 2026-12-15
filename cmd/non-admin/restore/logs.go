@@ -25,7 +25,7 @@ import (
 	"github.com/migtools/oadp-cli/cmd/shared"
 	nacv1alpha1 "github.com/migtools/oadp-non-admin/api/v1alpha1"
 	"github.com/spf13/cobra"
-	"github.com/vmware-tanzu/velero/pkg/client"
+	"github.com/velero-io/velero/pkg/client"
 	kbclient "sigs.k8s.io/controller-runtime/pkg/client"
 )
 

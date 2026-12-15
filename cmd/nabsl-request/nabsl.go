@@ -18,7 +18,7 @@ package nabsl
 
 import (
 	"github.com/spf13/cobra"
-	"github.com/vmware-tanzu/velero/pkg/client"
+	"github.com/velero-io/velero/pkg/client"
 )
 
 // NewNABSLRequestCommand creates the "nabsl-request" command for managing non-admin backup storage location requests

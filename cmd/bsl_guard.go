@@ -23,8 +23,8 @@ import (
 
 	"github.com/spf13/cobra"
 	"github.com/spf13/pflag"
-	velerov1 "github.com/vmware-tanzu/velero/pkg/apis/velero/v1"
-	clientcmd "github.com/vmware-tanzu/velero/pkg/client"
+	velerov1 "github.com/velero-io/velero/pkg/apis/velero/v1"
+	clientcmd "github.com/velero-io/velero/pkg/client"
 	kbclient "sigs.k8s.io/controller-runtime/pkg/client"
 )
 

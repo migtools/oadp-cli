@@ -18,7 +18,7 @@ package main
 
 import (
 	"github.com/migtools/oadp-cli/cmd"
-	velerocmd "github.com/vmware-tanzu/velero/pkg/cmd"
+	velerocmd "github.com/velero-io/velero/pkg/cmd"
 	_ "k8s.io/client-go/plugin/pkg/client/auth"
 	"k8s.io/klog/v2"
 )

@@ -22,7 +22,7 @@ import (
 	"github.com/migtools/oadp-cli/cmd/non-admin/restore"
 	"github.com/migtools/oadp-cli/cmd/non-admin/verbs"
 	"github.com/spf13/cobra"
-	"github.com/vmware-tanzu/velero/pkg/client"
+	"github.com/velero-io/velero/pkg/client"
 )
 
 // NewNonAdminCommand creates the top-level "nonadmin" subcommand

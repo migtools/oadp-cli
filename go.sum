@@ -391,8 +391,8 @@ github.com/mattn/go-isatty v0.0.20 h1:xfD0iDuEKnDkl03q4limB+vH+GxLEtL/jb4xVJSWWE
 github.com/mattn/go-isatty v0.0.20/go.mod h1:W+V8PltTTMOvKvAeJH7IuucS94S2C6jfK/D7dTCTo3Y=
 github.com/matttproud/golang_protobuf_extensions v1.0.1/go.mod h1:D8He9yQNgCq6Z5Ld7szi9bcBfOoFv/3dc6xSMkL2PC0=
 github.com/miekg/dns v1.0.14/go.mod h1:W1PPwlIAgtquWBMBEV9nkV9Cazfe8ScdGz/Lj7v3Nrg=
-github.com/migtools/oadp-non-admin v0.0.0-20261214135925-90fa42705021 h1:RX0t7Zq65cVFmOoYtbtvxsiytA89XxM6JZ6RALEsv7s=
-github.com/migtools/oadp-non-admin v0.0.0-20261214135925-90fa42705021/go.mod h1:ZhA1hulzz0d1PPlDcwaCAp5J0j8KikDCOnEErFASU4Q=
+github.com/migtools/oadp-non-admin v0.0.0-20261215085817-6da07e082634 h1:L6CV6daCpAjhhaFM5on3N2lC4jSrZZ5gbPXQI/guwmw=
+github.com/migtools/oadp-non-admin v0.0.0-20261215085817-6da07e082634/go.mod h1:RPOScj5C2xVD8LuvzLdCHMhFjN2gBqi5a2E/FHDvSX0=
 github.com/mitchellh/cli v1.0.0/go.mod h1:hNIlj7HEI86fIcpObd7a0FcrxTWetlwJDGcceTlRvqc=
 github.com/mitchellh/go-homedir v1.0.0/go.mod h1:SfyaCUpYCn1Vlf4IUYiD9fPX4A5wJrkLzIz1N1q0pr0=
 github.com/mitchellh/go-homedir v1.1.0/go.mod h1:SfyaCUpYCn1Vlf4IUYiD9fPX4A5wJrkLzIz1N1q0pr0=
@@ -438,10 +438,10 @@ github.com/onsi/gomega v1.7.1/go.mod h1:XdKZgCCFLUoM/7CFJVPcG8C1xQ1AJ0vpAezJrB7J
 github.com/onsi/gomega v1.10.1/go.mod h1:iN09h71vgCQne3DLsj+A5owkum+a2tYe+TOCB1ybHNo=
 github.com/onsi/gomega v1.35.1 h1:Cwbd75ZBPxFSuZ6T+rN/WCb/gOc6YgFBXLlZLhC7Ds4=
 github.com/onsi/gomega v1.35.1/go.mod h1:PvZbdDc8J6XJEpDK4HCuRBm8a6Fzp9/DmhC9C7yFlog=
-github.com/openshift/oadp-operator v1.0.2-0.20261214090025-91f55c6dcf17 h1:XWKjkFfn557plAAJFz8vQSWAkNabqoBT0O7eNDQik4U=
-github.com/openshift/oadp-operator v1.0.2-0.20261214090025-91f55c6dcf17/go.mod h1:6dgNUM2cNMdCGRyRB1MY6z6aYK5vCrGynQcpFJwALbc=
-github.com/openshift/velero v0.10.2-0.20261214132317-3ebc7cc1787a h1:VP+xzdd4A/ft8Jzl1OlFDPLcJ5VFvxygW36pIB5Apkk=
-github.com/openshift/velero v0.10.2-0.20261214132317-3ebc7cc1787a/go.mod h1:avIFRpO2uNc3D5X3smr0LMIbDeqFzANl1ef74ajv3aU=
+github.com/openshift/oadp-operator v1.0.2-0.20261215052842-d9e7032cdcf1 h1:t3a7dgIYWlEMheWdqI0lRE2MYHAo+NCPtF8GyjfHmkg=
+github.com/openshift/oadp-operator v1.0.2-0.20261215052842-d9e7032cdcf1/go.mod h1:sTH/xSeFnFnOhJOXPl1Qm4teblKwzlmmpIE8KgpBevY=
+github.com/openshift/velero v0.10.2-0.20261215004204-837d33b38add h1:+bfx9pPdQvuLYaQAEwPfvwVR1pcNcRVTMkJd1LuzqZk=
+github.com/openshift/velero v0.10.2-0.20261215004204-837d33b38add/go.mod h1:wHGXcAI2hSrA3RqUumHDu5/RE9fnfYsIMj7UnxmKwMU=
 github.com/pascaldekloe/goe v0.0.0-20180627143212-57f6aae5913c/go.mod h1:lzWF7FIEvWOWxwDKqyGYQf6ZUaNfKdP144TG7ZOy1lc=
 github.com/pelletier/go-toml v1.2.0/go.mod h1:5z9KED0ma1S8pY6P1sdut58dfprrGBbd/94hg7ilaic=
 github.com/pelletier/go-toml v1.9.3/go.mod h1:u1nR/EPcESfeI/szUZKdtJ0xRNbUoANCkoOuaOx1Y+c=

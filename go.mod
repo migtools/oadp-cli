@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/fatih/color v1.18.0
-	github.com/migtools/oadp-non-admin v0.0.0-20261214135925-90fa42705021
+	github.com/migtools/oadp-non-admin v0.0.0-20261215085817-6da07e082634
 	github.com/pkg/errors v0.9.1
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.0.10
@@ -77,7 +77,7 @@ require (
 	github.com/modern-go/reflect2 v1.0.2 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/oklog/run v1.0.0 // indirect
-	github.com/openshift/oadp-operator v1.0.2-0.20261214090025-91f55c6dcf17 // indirect
+	github.com/openshift/oadp-operator v1.0.2-0.20261215052842-d9e7032cdcf1 // indirect
 	github.com/prometheus/client_golang v1.23.2 // indirect
 	github.com/prometheus/client_model v0.6.2 // indirect
 	github.com/prometheus/common v0.67.4 // indirect
@@ -113,7 +113,7 @@ require (
 )
 
 // oadp-1.5 latest velero commit on openshift
-replace github.com/vmware-tanzu/velero => github.com/openshift/velero v0.10.2-0.20261214132317-3ebc7cc1787a
+replace github.com/vmware-tanzu/velero => github.com/openshift/velero v0.10.2-0.20261215004204-837d33b38add
 
 exclude github.com/kcp-dev/kcp/sdk v0.0.0-00010101000000-000000000000
 

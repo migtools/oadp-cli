@@ -27,7 +27,7 @@ import (
 	"github.com/migtools/oadp-cli/cmd/shared"
 	"github.com/spf13/cobra"
 	"github.com/spf13/pflag"
-	"github.com/vmware-tanzu/velero/pkg/client"
+	"github.com/velero-io/velero/pkg/client"
 )
 
 // MustGatherOptions holds the options for the must-gather command

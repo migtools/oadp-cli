@@ -19,7 +19,7 @@ limitations under the License.
 import (
 	"github.com/spf13/cobra"
 
-	"github.com/vmware-tanzu/velero/pkg/client"
+	"github.com/velero-io/velero/pkg/client"
 )
 
 // NewBackupCommand creates the "backup" subcommand under nonadmin
